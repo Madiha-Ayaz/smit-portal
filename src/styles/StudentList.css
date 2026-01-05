@@ -1,0 +1,33 @@
+.student-list {
+  padding: 20px;
+}
+
+.student-list-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.list-header {
+  margin-bottom: 24px;
+}
+
+.list-title {
+  margin-bottom: 8px !important;
+}
+
+.list-controls {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+  .list-controls {
+    justify-content: center;
+  }
+
+  .list-controls .ant-input-search {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+}

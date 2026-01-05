@@ -1,0 +1,22 @@
+.user-profile {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.profile-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-title {
+  text-align: center;
+  color: #1890ff !important;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .user-profile {
+    padding: 10px;
+  }
+}

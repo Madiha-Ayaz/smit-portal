@@ -1,0 +1,175 @@
+.registration-form-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.registration-form-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.registration-form-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.registration-form-error {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  border: 1px solid #fcc;
+}
+
+.registration-form-success {
+  background-color: #efe;
+  color: #363;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  border: 1px solid #cfc;
+  text-align: center;
+  font-weight: bold;
+}
+
+.registration-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.md-col-span-2 {
+  grid-column: span 2;
+}
+
+.registration-form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.registration-form-input,
+.registration-form-select,
+.registration-form-textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.registration-form-input:focus,
+.registration-form-select:focus,
+.registration-form-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+.registration-form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.registration-form-button-container {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.registration-form-button {
+  background-color: #667eea;
+  color: white;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.registration-form-button:hover {
+  background-color: #5a6fd8;
+}
+
+.registration-form-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+.registration-actions {
+  text-align: center;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  border: 1px solid #e9ecef;
+}
+
+.success-message {
+  font-size: 1.1rem;
+  color: #28a745;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.view-course-btn-link {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white !important;
+  text-decoration: none;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+
+.view-course-btn-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-decoration: none !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .registration-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .md-col-span-2 {
+    grid-column: span 1;
+  }
+
+  .registration-form-card {
+    padding: 1rem;
+  }
+
+  .registration-form-title {
+    font-size: 1.5rem;
+  }
+
+  .registration-actions {
+    padding: 0.75rem;
+  }
+
+  .view-course-btn {
+    width: 100%;
+    padding: 0.75rem;
+  }
+}

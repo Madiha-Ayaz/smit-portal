@@ -1,0 +1,23 @@
+@import './styles/global.css';
+
+/* Additional app-specific styles can go here */
+
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.logo {
+  display: none; /* Hide the default Vite/React logos in our app */
+}
+
+.card {
+  padding: 0;
+}
+
+
+.read-the-docs {
+  display: none; /* Hide the default docs in our app */
+}
